@@ -1,25 +1,25 @@
 
-<!--
-  SIMANE ETTHABITY — GitHub Profile
-  Editorial design / Burgundy & charcoal
--->
+<!-- ===================================================== -->
+<!--                  SIMANE ETTHABITY                     -->
+<!--                  GITHUB PROFILE                       -->
+<!-- ===================================================== -->
 
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0d0b0c&height=190&section=header&text=SIMANE%20ETTHABITY&fontSize=42&fontColor=f5edf0&fontAlignY=42&desc=Curiosity%20into%20creation.&descSize=16&descColor=c18a98&animation=fadeIn" width="100%" />
-
-  <br/>
-
-  <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=17&duration=3500&pause=1200&color=C18A98&center=true&vCenter=true&width=500&lines=Computer+Science+Student;Aspiring+Software+Engineer;Exploring+AI+%26+Software+Development;Learning.+Building.+Improving." alt="Typing introduction" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0D0B0C,50:3B1019,100:780B12&text=SIMANE%20ETTHABITY&fontColor=FFFFFF&fontSize=42&fontAlignY=38&desc=Computer%20Science%20Student%20%7C%20Developer%20%7C%20Creative%20Thinker&descAlignY=58&descSize=14&animation=fadeIn" width="100%" />
 
   <br/>
 
   <a href="https://simane28.github.io/">
-    <img src="https://img.shields.io/badge/PORTFOLIO-780B12?style=flat-square&logo=firefox&logoColor=white" />
+    <img src="https://img.shields.io/badge/PORTFOLIO-780B12?style=for-the-badge&logo=firefox&logoColor=white" />
   </a>
-  <a href="https://github.com/simane28?tab=repositories">
-    <img src="https://img.shields.io/badge/PROJECTS-292326?style=flat-square&logo=github&logoColor=white" />
+  <a href="https://github.com/simane28">
+    <img src="https://img.shields.io/badge/GITHUB-0D0B0C?style=for-the-badge&logo=github&logoColor=white" />
   </a>
+
+  <br/><br/>
+
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=C18A98&center=true&vCenter=true&width=550&lines=Building+ideas+into+real+projects.;Learning%2C+experimenting%2C+and+creating.;Turning+curiosity+into+code." />
 
 </div>
 
@@ -27,21 +27,27 @@
 
 ---
 
-<h2 align="center">01 &nbsp; / &nbsp; THE PERSON</h2>
+<h2 align="center">01 &nbsp; / &nbsp; ABOUT ME</h2>
 
-### A little about me.
+<p align="center">
+  I'm a <b>Computer Science student</b> interested in software development,
+  artificial intelligence, and building useful digital experiences.
+  <br/><br/>
+  I enjoy exploring new technologies, solving problems, and turning ideas
+  into projects — from backend systems to AI-powered applications.
+  <br/><br/>
+  Currently learning, building, and looking for opportunities to grow.
+</p>
 
-Hi! I'm **Simane**, a Computer Science student interested in software engineering, artificial intelligence, and building useful digital experiences.
+<br/>
 
-I enjoy exploring how things work, experimenting with new technologies, and turning ideas into practical projects.
+<div align="center">
 
-- 🎓 Studying Computer Science.
-- 💻 Interested in software development and AI.
-- ⚙️ Enjoy building applications and automating workflows.
-- 🌱 Always learning something new.
-- 🎯 Working towards becoming a better engineer, one project at a time.
+  <img src="https://img.shields.io/badge/FOCUS-Software%20Development-780B12?style=flat-square" />
+  <img src="https://img.shields.io/badge/INTEREST-AI%20%26%20Automation-292326?style=flat-square" />
+  <img src="https://img.shields.io/badge/BASED%20IN-Morocco-780B12?style=flat-square" />
 
-> "The best way to learn is to build something."
+</div>
 
 <br/>
 
@@ -49,26 +55,39 @@ I enjoy exploring how things work, experimenting with new technologies, and turn
 
 <h2 align="center">02 &nbsp; / &nbsp; THE TOOLBOX</h2>
 
-### Languages & Technologies
+<p align="center">
+  <i>Languages, technologies & tools I work with.</i>
+</p>
 
-<div align="center">
+### 01 — Programming Languages
 
-  <img src="https://skillicons.dev/icons?i=java,c,cpp,js,html,css,postgres,git,github,vscode&theme=dark" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,c,cpp,js,html,css&theme=dark" />
+</p>
 
-</div>
+### 02 — Databases
 
-<br/>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=postgres&theme=dark" />
+  <img src="https://img.shields.io/badge/pgAdmin-326690?style=flat-square&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-780B12?style=flat-square" />
+  <img src="https://img.shields.io/badge/PL%2FpgSQL-292326?style=flat-square" />
+</p>
 
-### Currently exploring
+### 03 — Development Tools
 
-<div align="center">
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark" />
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" />
+</p>
 
-  <img src="https://img.shields.io/badge/Software_Engineering-780B12?style=flat-square" />
-  <img src="https://img.shields.io/badge/Artificial_Intelligence-292326?style=flat-square" />
-  <img src="https://img.shields.io/badge/Automation-780B12?style=flat-square" />
-  <img src="https://img.shields.io/badge/Database_Design-292326?style=flat-square" />
+### 04 — AI & Integrations
 
-</div>
+<p align="left">
+  <img src="https://img.shields.io/badge/OpenRouter-6467F2?style=flat-square" />
+  <img src="https://img.shields.io/badge/Mistral_AI-780B12?style=flat-square" />
+  <img src="https://img.shields.io/badge/Google_Calendar_API-4285F4?style=flat-square&logo=googlecalendar&logoColor=white" />
+</p>
 
 <br/>
 
@@ -76,60 +95,86 @@ I enjoy exploring how things work, experimenting with new technologies, and turn
 
 <h2 align="center">03 &nbsp; / &nbsp; SELECTED WORKS</h2>
 
-### Ideas made tangible.
-
-A collection of projects, experiments, and things I've enjoyed building.
+<p align="center">
+  <i>A selection of projects I've worked on and ideas I've brought to life.</i>
+</p>
 
 <table>
   <tr>
-    <td width="50%">
+    <td width="50%" valign="top">
+
       <h3>01. Construction Management</h3>
-      <p>A Java application for managing construction-site operations, including materials, stock, budgets, and personnel.</p>
-      <p><sub>JAVA · POSTGRESQL</sub></p>
+
+      A Java application for managing construction-site operations, including materials, stock, budgets, and personnel.
+
+      <br/>
+
+      <img src="https://img.shields.io/badge/Java-780B12?style=flat-square&logo=openjdk&logoColor=white" />
+      <img src="https://img.shields.io/badge/PostgreSQL-292326?style=flat-square&logo=postgresql&logoColor=white" />
+
     </td>
-    <td width="50%">
+    <td width="50%" valign="top">
+
       <h3>02. AI Fitness Assistant</h3>
-      <p>An AI-powered fitness chatbot experiment using automation and language models.</p>
-      <p><sub>N8N · MISTRAL · OPENROUTER</sub></p>
+
+      An AI-powered fitness chatbot built with workflow automation and language models.
+
+      <br/>
+
+      <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" />
+      <img src="https://img.shields.io/badge/Mistral_AI-780B12?style=flat-square" />
+      <img src="https://img.shields.io/badge/OpenRouter-6467F2?style=flat-square" />
+
     </td>
   </tr>
+
   <tr>
-    <td width="50%">
+    <td width="50%" valign="top">
+
       <h3>03. AutoReserve</h3>
-      <p>An appointment reservation project exploring calendar integration and workflow automation.</p>
-      <p><sub>JAVASCRIPT · GOOGLE CALENDAR · N8N</sub></p>
+
+      An appointment reservation automation project designed around date and time management and Google Calendar integration.
+
+      <br/>
+
+      <img src="https://img.shields.io/badge/JavaScript-292326?style=flat-square&logo=javascript&logoColor=white" />
+      <img src="https://img.shields.io/badge/Google_Calendar_API-4285F4?style=flat-square&logo=googlecalendar&logoColor=white" />
+
     </td>
-    <td width="50%">
+    <td width="50%" valign="top">
+
       <h3>04. Morocco House Estimator</h3>
-      <p>An AI-based project exploring house price estimation in the Moroccan real-estate market.</p>
-      <p><sub>AI · WEB DEVELOPMENT</sub></p>
+
+      An AI-based web project exploring house price estimation in the Moroccan real-estate market.
+
+      <br/>
+
+      <img src="https://img.shields.io/badge/AI-780B12?style=flat-square" />
+      <img src="https://img.shields.io/badge/Web_Development-292326?style=flat-square" />
+
     </td>
   </tr>
 </table>
-
-<div align="center">
-  <a href="https://github.com/simane28?tab=repositories">
-    <img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-780B12?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</div>
 
 <br/>
 
 ---
 
-<h2 align="center">04 &nbsp; / &nbsp; THE ACTIVITY</h2>
+<h2 align="center">04 &nbsp; / &nbsp; GITHUB ACTIVITY</h2>
 
-### A work in progress.
+<p align="center">
+  <i>Every commit is a step forward.</i>
+</p>
 
 <div align="center">
 
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=simane28&show_icons=true&hide_border=true&bg_color=0d0b0c&title_color=c18a98&icon_color=c18a98&text_color=e8dfe2&ring_color=780b12" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=simane28&show_icons=true&hide_border=true&bg_color=0D0B0C&title_color=C18A98&icon_color=780B12&text_color=FFFFFF&ring_color=780B12" />
 
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=simane28&layout=compact&hide_border=true&bg_color=0d0b0c&title_color=c18a98&text_color=e8dfe2" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=simane28&layout=compact&hide_border=true&bg_color=0D0B0C&title_color=C18A98&text_color=FFFFFF" />
 
   <br/><br/>
 
-  <img width="90%" src="https://streak-stats.demolab.com?user=simane28&hide_border=true&background=0D0B0C&ring=780B12&fire=C18A98&currStreakLabel=C18A98&sideLabels=C18A98&dates=9B9296&currStreakNum=FFFFFF&sideNums=FFFFFF" />
+  <img width="70%" src="https://streak-stats.demolab.com?user=simane28&hide_border=true&background=0D0B0C&ring=780B12&fire=C18A98&currStreakLabel=C18A98&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=999999" />
 
 </div>
 
@@ -139,11 +184,14 @@ A collection of projects, experiments, and things I've enjoyed building.
 
 <h2 align="center">05 &nbsp; / &nbsp; BEYOND THE CODE</h2>
 
-Not everything happens in a code editor.
-
-I enjoy creativity, discovering new ideas, exploring technology, and finding inspiration in things outside the digital world.
-
-I believe good engineering is not only about writing code. It's also about curiosity, problem-solving, and seeing possibilities where others see limitations.
+<p align="center">
+  Technology is more than writing code.
+  <br/>
+  I enjoy creativity, design, discovering new ideas,
+  and finding different ways to approach problems.
+  <br/><br/>
+  <i>Curious by nature. Creative by choice.</i>
+</p>
 
 <br/>
 
@@ -151,26 +199,32 @@ I believe good engineering is not only about writing code. It's also about curio
 
 <h2 align="center">06 &nbsp; / &nbsp; LET'S CONNECT</h2>
 
+<p align="center">
+  Interested in collaborating, exchanging ideas, or discussing technology?
+  <br/>
+  Feel free to reach out.
+</p>
+
 <div align="center">
 
   <a href="https://github.com/simane28">
-    <img src="https://img.shields.io/badge/GitHub-171416?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-0D0B0C?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 
   <a href="https://simane28.github.io/">
     <img src="https://img.shields.io/badge/Portfolio-780B12?style=for-the-badge&logo=firefox&logoColor=white" />
   </a>
 
-  <!-- Add your LinkedIn and email links here when ready -->
+  <!-- Add your LinkedIn URL when ready -->
 
-  <br/><br/>
+</div>
 
-  <sub>Thanks for stopping by. Have a good one!</sub>
+<br/>
 
-  <br/><br/>
+<div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=780b12&height=4&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:780B12,50:3B1019,100:0D0B0C" width="100%" />
 
-  <sub>SIMANE ETTHABITY © 2026 · BUILT WITH CURIOSITY.</sub>
+  <sub>Designed with intention. Built with curiosity.</sub>
 
 </div>
